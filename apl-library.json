@@ -1,0 +1,20 @@
+{
+  "name": "sidepose",
+  "package": "sidepose",
+  "version": "1.0.0",
+  "title": "مكتبة sidepose للغة APL",
+  "description": "مكتبة sidepose للغة APL. كلمات عربية للغة APL تلف حزمة sidepose.",
+  "entry": "sidepose_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sidepose"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sidepose"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sidepose"
+}
