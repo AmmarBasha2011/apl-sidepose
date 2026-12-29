@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة sidepose للغة APL
 
 مكتبة sidepose للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sidepose`.
